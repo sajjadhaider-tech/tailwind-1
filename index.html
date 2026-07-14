@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="icon" type="image/x-icon" href="https://picsum.photos/id/10/16/16">
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">
+            
+            <div class="flex items-center">
+                <img src="data:image/png;base64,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" alt="Logo" class="h-10 w-10 object-contain rounded-full">
+            </div>
+            
+
+            <nav class="flex space-x-6 md:space-x-8 font-medium text-sm md:text-base">
+                <a href="#home" class="hover:text-blue-600 transition-colors">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="#projects" class="hover:text-blue-600 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a>
+            </nav>
+
+            <div>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition-colors text-sm md:text-base">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="home" class="max-w-6xl mx-auto px-4 py-12">
+        
+        <div class="text-center my-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">
+                Welcome to My Portfolio
+            </h1>
+            <p class="mt-4 text-lg text-gray-600 max-w-xl mx-auto">
+                Discover my work, my journey, and let's build something exceptional together.
+            </p>
+        </div>
+
+        <hr class="border-gray-200 my-16">
+
+        <section id="about" class="my-16">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+             
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <img src="https://picsum.photos/id/1025/400/400" alt="About Me Profile" class="rounded-2xl shadow-lg max-w-sm w-full object-cover aspect-square">
+                </div>
+              
+                <div class="w-full md:w-1/2 space-y-4">
+                    <h2 class="text-3xl font-bold text-gray-900">About Me</h2>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Hello! I am a passionate developer dedicated to building sleek, functional, and user-centric web applications. With a strong eye for clean design layouts and modular styling structures, I bridge the gap between creative design concepts and solid backend performance mechanics.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200 my-16">
+
+        <section id="projects" class="my-16">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-10">My Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+               
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://picsum.photos/id/119/400/250" alt="Project One Mockup" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            A modern digital storefront featuring seamless payment checkout integration and scalable layout components built with custom Tailwind interfaces.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://picsum.photos/id/180/400/250" alt="Project Two Mockup" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Analytics Dashboard</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Interactive visual panel optimized for complex real-time operations, providing clean statistical insights and robust layout patterns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://picsum.photos/id/3" alt="Project Three Mockup" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Task Planner App</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            A streamlined personal productivity application prioritizing fast responsiveness, clean modular interfaces, and dynamic rendering.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200 my-16">
+
+        <section id="contact" class="my-16 max-w-lg mx-auto bg-white p-8 rounded-2xl shadow-md">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-6">Contact Me</h2>
+              
+            
+            <form action="thankyou.html" method="POST" class="space-y-5">
+                <div>
+                    <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Name</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-semibold text-gray-700 mb-1">Email</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Comment</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-medium py-2.5 px-4 rounded-lg hover:bg-blue-700 transition-colors shadow-sm">
+                    Submit
+                </button> 
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 mt-12">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col items-center justify-center text-center space-y-6">
+            
+            <div class="flex flex-wrap justify-center gap-6 text-sm font-medium">
+                <a href="#home" class="hover:text-white transition-colors">Home</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <div class="flex justify-center space-x-6 text-lg">
+                <a href="https://facebook.com" target="_blank" rel="noopener" class="hover:text-white transition-colors">Facebook</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener" class="hover:text-white transition-colors">Twitter</a>
+                <a href="http://127.0.0.1:5500/index.html" target="_blank" rel="noopener" class="hover:text-white transition-colors">LinkedIn</a>
+            </div>
+
+            <div class="text-xs text-gray-500 border-t border-gray-800 w-full pt-6">
+                 2026 Portfolio Project. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
